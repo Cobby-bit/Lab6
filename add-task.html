@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add task | Study Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <a href="index.html"><img src="images/logo.svg" width="48" height="48" alt="Study Planner home page"></a>
+    <p>Study Planner</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tasks.html">Tasks</a></li>
+        <li><a href="add-task.html" aria-current="page">Add task</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Add a task</h1>
+    <p>Fields marked with an asterisk (*) are required.</p>
+
+    <form action="tasks.html" method="get">
+      <p>
+        <label for="title">Task title *</label><br>
+        <input type="text" id="title" name="title" required minlength="3" maxlength="60">
+      </p>
+
+      <p>
+        <label for="course">Course code *</label><br>
+        <input type="text" id="course" name="course" required pattern="[A-Z]{4}[0-9]{3}"
+               title="Four capital letters, then three digits, for example DCIT323">
+      </p>
+
+      <p>
+        <label for="kind">Kind *</label><br>
+        <select id="kind" name="kind" required>
+          <option value="">Choose one</option>
+          <option value="lab">Lab</option>
+          <option value="assignment">Assignment</option>
+          <option value="quiz">Quiz</option>
+          <option value="exam">Exam</option>
+          <option value="project">Project</option>
+        </select>
+      </p>
+            <p>
+        <label for="due">Due date *</label><br>
+        <input type="date" id="due" name="due" required>
+      </p>
+
+      <p>
+        <label for="hours">Hours needed</label><br>
+        <input type="number" id="hours" name="hours" min="1" max="40">
+      </p>
+
+      <fieldset>
+        <legend>Priority *</legend>
+        <input type="radio" id="priority-low" name="priority" value="low" required>
+        <label for="priority-low">Low</label>
+        <input type="radio" id="priority-medium" name="priority" value="medium" checked>
+        <label for="priority-medium">Medium</label>
+        <input type="radio" id="priority-high" name="priority" value="high">
+        <label for="priority-high">High</label>
+      </fieldset>
+            <p>
+        <label for="email">Reminder email</label><br>
+        <input type="email" id="email" name="email">
+      </p>
+
+      <p>
+        <input type="checkbox" id="reminder" name="reminder" value="yes">
+        <label for="reminder">Send me a reminder</label>
+      </p>
+
+      <p>
+        <label for="notes">Notes</label><br>
+        <textarea id="notes" name="notes" rows="4" maxlength="500"></textarea>
+      </p>
+            <button type="submit">Add task</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Benjamin Ayivoh. <a href="mailto:baayivoh@st.ug.edu.gh">Email me</a></p>
+  </footer>
+</body>
+</html>

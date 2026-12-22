@@ -1,0 +1,27 @@
+{
+  "name": "dcit323-lab6-22382322",
+  "version": "1.0.0",
+  "description": "The full instructions are in [instructions.md](instructions.md). Start with Setup. Fill in every section below before the deadline, and keep these headings and the `Name:` and `Student ID:` labels as they are.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check": "html-validate *.html",
+    "serve": "http-server . -p 3000 -c-1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DCIT323-MULTIMEDIA-AND-WEB-DESIGN-26-27/dcit323-lab6-22382322.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DCIT323-MULTIMEDIA-AND-WEB-DESIGN-26-27/dcit323-lab6-22382322/issues"
+  },
+  "homepage": "https://github.com/DCIT323-MULTIMEDIA-AND-WEB-DESIGN-26-27/dcit323-lab6-22382322#readme",
+  "devDependencies": {
+    "html-validate": "^11.29.0",
+    "http-server": "^14.1.1"
+  }
+}
